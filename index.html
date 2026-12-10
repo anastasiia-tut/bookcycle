@@ -1,0 +1,726 @@
+<!DOCTYPE html> 
+
+<html lang="uk">
+<head>
+  <!-- Базові налаштування документа -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookCycle — купуй і продавай прочитані книги</title>
+  <meta name="description" content="BookCycle — екологічна платформа для спільноти книголюбів: купуй і продавай прочитані книги, знаходь рідкісні видання по всій країні.">
+
+  <!-- Шрифти: Playfair Display (заголовки) і Playpen Sans (основний текст) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Playpen+Sans:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Підключення файлу стилів -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА САЙТУ -->
+  <header class="header">
+    <div class="container header__inner">
+
+      <!-- Логотип -->
+      <a class="logo" href="#">
+        <img class="logo__img" src="img/logo.webp" alt="Логотип BookCycle" width="86" height="72">
+      </a>
+
+      <!-- прихований чекбокс — «пам'ятає», відкрите меню чи ні.
+           порядок input → label → nav  -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+      <!--іконка бургера. Клік по label перемикає чекбокс вище -->
+      <label class="burger" for="nav-toggle" aria-label="Відкрити меню"><span></span></label>
+
+      <!-- Головне меню  -->
+      <nav class="nav">
+        <ul class="menu">
+          <li><a class="menu__link" href="#about">Про нас</a></li>
+          <li><a class="menu__link" href="#how">Як це працює</a></li>
+          <li><a class="menu__link" href="#catalog">Каталог</a></li>
+          <li><a class="menu__link" href="#new">Новинки</a></li>
+          <li><a class="menu__link" href="#top">Топ ціна</a></li>
+          <li><a class="menu__link" href="#signup">Увійти</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- loading="lazy" decoding="async" — вони вантажаться лише коли до них доскролять -->
+  <main>
+
+    <!-- ПЕРШИЙ ЕКРАН -->
+    <section class="hero">
+
+      <!-- Ліва колонка -->
+      <div class="hero__card">
+        <h1 class="hero__title"><span class="hero__marker">Дай книгам друге життя. Купуй та продавай прочитане.</span></h1>
+        <h3 class="hero__subtitle">Обмінюйся історіями, звільняй полиці та знаходь рідкісні видання серед тисяч книголюбів по всій країні.</h3>
+        <div class="hero__buttons">
+          <a class="btn" href="#catalog">Купити</a>
+          <a class="btn" href="#how">Продати</a>
+        </div>
+      </div>
+
+      <!-- Права колонка -->
+      <div class="hero__photo">
+        <img class="hero__img" src="img/hero.webp" alt="Затишний куток для читання: крісло та стелаж з книжками" width="900" height="720">
+      </div>
+
+    </section>
+
+    <div class="deco-zone">
+
+      <!-- Фонова книжка ЗЛІВА (нахил -45°, ховається за лівий край) -->
+      <img class="deco deco--left"  src="img/fonbook1.webp" alt="" width="640" height="543" aria-hidden="true" decoding="async">
+
+      <!-- Фонова книжка СПРАВА (нахил 45°, ховається за правий край) -->
+      <img class="deco deco--right" src="img/fonbook1.webp" alt="" width="640" height="543" aria-hidden="true" decoding="async">
+      <!-- ДРУГА фонова книжка ЗЛІВА (та сама картинка, але з іншим класом для позиціонування) -->
+      <img class="deco deco--left-2" src="img/fonbook1.webp" alt="" width="640" height="543" aria-hidden="true" decoding="async">
+
+      <img class="deco deco--right-2" src="img/fonbook1.webp" alt="" width="640" height="543" aria-hidden="true" decoding="async">
+
+      <img class="deco deco--left-3" src="img/fonbook1.webp" alt="" width="640" height="543" aria-hidden="true" decoding="async">
+
+      <img class="deco deco--right-3" src="img/fonbook1.webp" alt="" width="640" height="543" aria-hidden="true" decoding="async">
+
+      <img class="deco deco--mobile-only" src="img/fonbook1.webp" alt="" width="640" height="543" aria-hidden="true" decoding="async">
+
+    <!-- ПРО НАС -->
+    <section class="about" id="about">
+
+      <div class="container about__inner">
+
+        <h2 class="about__title">Про нас</h2>
+
+        <!-- Фото на задньому фоні -->
+        <div class="frame about__frame">
+          <div class="frame__inner">
+            <h3 class="frame__title">Даємо друге життя книжкам разом з вами</h3>
+            <p class="frame__text">BookCycle — це екологічна платформа для спільноти книголюбів, де кожна прочитана книга знаходить нового читача. Ми віримо, що хороша книга не повинна припадати пилом на полиці.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ЯК ЦЕ ПРАЦЮЄ -->
+    <section class="how" id="how">
+
+      <div class="container how__inner">
+
+        <!-- «Купити»  -->
+        <div class="how__row">
+          <div class="frame how__frame">
+            <div class="frame__inner">
+              <h3 class="frame__title">Купити</h3>
+              <ol class="steps">
+                <li>01. Обирай: Знаходь бажану книгу в каталозі за вигідною ціною.</li>
+                <li>02. Замовляй: Оформлюй безпечну покупку з доставкою Новою Поштою або Укрпоштою.</li>
+                <li>03. Читай: Отримуй книжку, насолоджуйся читанням та ділися враженнями.</li>
+              </ol>
+            </div>
+          </div>
+          <h2 class="how__title">Як це працює</h2>
+        </div>
+
+        <!-- «Продати» -->
+        <div class="how__row how__row--end">
+          <div class="frame how__frame how__frame--wide">
+            <div class="frame__inner">
+              <h3 class="frame__title">Продати</h3>
+              <ol class="steps">
+                <li>01. Додавай: Зроби 2–3 фото книги, вкажи стан та свою ціну.</li>
+                <li>02. Відправляй: Отримай сповіщення про замовлення та відправ книгу покупцю.</li>
+                <li>03. Отримуй: Кошти зараховуються на твою картку одразу після отримання книги покупцем.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- КАТАЛОГ -->
+    <section class="catalog" id="catalog">
+      <div class="container">
+
+        <h2 class="title-right">Каталог</h2>
+
+        <div class="frame">
+          <div class="frame__inner">
+            <h3 class="frame__title frame__title--left">Шукай нові книги тут:</h3>
+
+            <form class="filters" action="#" method="get">
+              <!-- Пошук за назвою -->
+              <label class="field">
+                <input class="field__input" type="search" name="title" placeholder="Назва">
+                <img class="field__icon" src="img/search-icon(1).webp" alt="" width="22" height="22" loading="lazy" decoding="async">
+              </label>
+
+              <!-- Три фільтри в один ряд -->
+              <div class="filters__row">
+                <label class="select">
+                  <select class="select__control" name="genre">
+                    <option value="">Жанр</option>
+                    <option value="fantasy">Фентезі</option>
+                    <option value="detective">Детектив</option>
+                  </select>
+                </label>
+                <label class="select">
+                  <select class="select__control" name="lang">
+                    <option value="">Мова</option>
+                    <option value="uk">Українська</option>
+                    <option value="en">Англійська</option>
+                  </select>
+                </label>
+                <label class="select">
+                  <select class="select__control" name="price">
+                    <option value="">Ціна</option>
+                    <option value="low">До 200 грн</option>
+                    <option value="high">Від 200 грн</option>
+                  </select>
+                </label>
+              </div>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- НОВИНКИ -->
+    <section class="novelty" id="new">
+
+      <div class="container">
+
+        <h2 class="title-left">Новинки</h2>
+
+        <!-- Усі картки «Новинок» в одному контейнері -->
+        <div class="books">
+          <article class="book">
+            <img class="book__cover" src="img/b11.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Вересень</h3>
+            <p class="book__author">Розамунда Пілчер</p>
+            <div class="book__buy"><span class="book__price">345 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b2.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Загублені</h3>
+            <p class="book__author">Саймон Бекетт</p>
+            <div class="book__buy"><span class="book__price">245 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b3.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Кохання без драми. Як плекати стосунки в парі</h3>
+            <p class="book__author">Марта Приріз</p>
+            <div class="book__buy"><span class="book__price">300 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b4.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Бог завжди подорожує інкогніто</h3>
+            <p class="book__author">Лоран Гунель</p>
+            <div class="book__buy"><span class="book__price">250 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b5.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Маленький принц</h3>
+            <p class="book__author">Антуан де Сент-Екзюпері</p>
+            <div class="book__buy"><span class="book__price">150 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b6.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Добрі духи. Книга 1</h3>
+            <p class="book__author">Б. К. Борісон</p>
+            <div class="book__buy"><span class="book__price">95 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b7.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Про письменство. Мемуари про ремесло</h3>
+            <p class="book__author">Стівен Кінг</p>
+            <div class="book__buy"><span class="book__price">345 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b8.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Людина в пошуках справжнього сенсу. Психолог у концтаборі</h3>
+            <p class="book__author">Віктор Франкл</p>
+            <div class="book__buy"><span class="book__price">125 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b9.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Мистецтво любові</h3>
+            <p class="book__author">Еріх Фромм</p>
+            <div class="book__buy"><span class="book__price">145 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b10.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Книгарня «Булочка з корицею». Гавань Мрій. Книга 2</h3>
+            <p class="book__author">Лорі Ґілмор</p>
+            <div class="book__buy"><span class="book__price">285 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b111.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Приховані малюнки</h3>
+            <p class="book__author">Джейсон Рекулак</p>
+            <div class="book__buy"><span class="book__price">354 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b12.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">48 законів влади</h3>
+            <p class="book__author">Роберт Грін</p>
+            <div class="book__buy"><span class="book__price">165 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+        </div> 
+
+      </div>
+    </section>
+
+    <!--  ТОП ЦІНА -->
+    <section class="top" id="top">
+
+      <div class="container">
+
+        <h2 class="title-right">Топ ціна</h2>
+
+        <!-- Усі картки «Топ ціна» в одному контейнері: «Фентезі» + 4 книжки, «Детектив» + 4 книжки -->
+        <div class="books">
+          <a class="category category--fantasy" href="#catalog">
+            <span class="category__name">Фентезі</span>
+          </a>
+          <article class="book">
+            <img class="book__cover" src="img/b13.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">І вся ця спотворена слава. Книга 3</h3>
+            <p class="book__author">Тагере Мафі</p>
+            <div class="book__buy"><span class="book__price">123 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b14.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Ангер. Маєток Мороку. Книга 1</h3>
+            <p class="book__author">Anna Stasia Dragon</p>
+            <div class="book__buy"><span class="book__price">159 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b15.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Що впало, те пропало</h3>
+            <p class="book__author">Стівен Кінг</p>
+            <div class="book__buy"><span class="book__price">247 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b16.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Вістря ножа</h3>
+            <p class="book__author">Джо Аберкромбі</p>
+            <div class="book__buy"><span class="book__price">213 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+
+          <div class="books__break" aria-hidden="true"></div>
+
+          <a class="category category--detective" href="#catalog">
+            <span class="category__name">Детектив</span>
+          </a>
+
+          <article class="book">
+            <img class="book__cover" src="img/b17.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">У напрямку до нуля</h3>
+            <p class="book__author">Аґата Крісті</p>
+            <div class="book__buy"><span class="book__price">150 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b18.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Дім тиші. Книга 4</h3>
+            <p class="book__author">Донато Каррізі</p>
+            <div class="book__buy"><span class="book__price">145 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b19.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Дім вогнів. Книга 3</h3>
+            <p class="book__author">Донато Каррізі</p>
+            <div class="book__buy"><span class="book__price">145 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+          <article class="book">
+            <img class="book__cover" src="img/b20.webp" alt="Обкладинка книги" width="180" height="230" loading="lazy" decoding="async">
+            <h3 class="book__title">Поганці</h3>
+            <p class="book__author">Джулі Мей Коен</p>
+            <div class="book__buy"><span class="book__price">345 грн</span><a class="btn btn--light" href="#signup">Купити</a></div>
+          </article>
+        </div>
+
+        <!-- Кнопка «Ще» -->
+        <div class="more">
+          <a class="btn btn--small" href="#catalog">Ще</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!--  «ПРОДАТИ КНИГУ»  -->
+    <section class="sell" id="sell">
+      <div class="container">
+        <h2 class="title-left">Продати книгу</h2>
+        <div class="frame">
+          <div class="frame__inner sell__inner">
+
+            <!-- <form>: action — куди надсилати дані, method — як -->
+            <form class="form" action="#" method="post">
+
+              <!-- «Про книгу».
+                   <fieldset> об'єднує пов'язані поля, <legend> — назва групи  -->
+              <fieldset class="form__group">
+                <legend class="form__legend">Про книгу</legend>
+
+                <!-- Ряд із двох полів (flex у CSS: на вузьких екранах поля стають одне під одним) -->
+                <div class="form__row">
+
+                  <!--клік по підпису ставить курсор у поле
+                       required — поле обов'язкове. minlength/maxlength — обмеження довжини тексту. -->
+                  <div class="form__field">
+                    <label class="form__label" for="sell-title">Назва книги</label>
+                    <input class="form__control" type="text" id="sell-title" name="title"
+                           required minlength="2" maxlength="100" placeholder="Наприклад: Маленький принц">
+                  </div>
+
+                  <div class="form__field">
+                    <label class="form__label" for="sell-author">Автор</label>
+                    <input class="form__control" type="text" id="sell-author" name="author"
+                           required minlength="2" maxlength="80" placeholder="Наприклад: Антуан де Сент-Екзюпері">
+                  </div>
+                </div>
+
+                <div class="form__row">
+
+                  <!-- <select> — випадаючий список. Перший <option> з порожнім value="" разом з required не дає відправити форму, поки не обрано жанр. -->
+                  <div class="form__field">
+                    <label class="form__label" for="sell-genre">Жанр</label>
+                    <select class="form__control" id="sell-genre" name="genre" required>
+                      <option value="">Оберіть жанр</option>
+                      <option value="fantasy">Фентезі</option>
+                      <option value="detective">Детектив</option>
+                      <option value="novel">Роман</option>
+                      <option value="psychology">Психологія</option>
+                      <option value="classic">Класика</option>
+                    </select>
+                  </div>
+
+                  <!-- type="number": на смартфоні відкриває цифрову клавіатуру; min/max — допустимі межі значення -->
+                  <div class="form__field">
+                    <label class="form__label" for="sell-price">Ціна, грн</label>
+                    <input class="form__control" type="number" id="sell-price" name="price"
+                           required min="1" max="10000" step="1" inputmode="numeric" placeholder="Наприклад: 150">
+                  </div>
+                </div>
+
+                <!-- «Стан книги» — вкладений fieldset зі своєю legend
+                     required достатньо поставити на одну кнопку групи. -->
+                <fieldset class="form__group form__group--radio">
+                  <legend class="form__legend form__legend--small">Стан книги</legend>
+                  <div class="form__choices">
+                    <div class="form__choice">
+                      <input type="radio" id="sell-cond-new" name="condition" value="new" required>
+                      <label for="sell-cond-new">Як нова</label>
+                    </div>
+                    <div class="form__choice">
+                      <input type="radio" id="sell-cond-good" name="condition" value="good">
+                      <label for="sell-cond-good">Добрий</label>
+                    </div>
+                    <div class="form__choice">
+                      <input type="radio" id="sell-cond-fair" name="condition" value="fair">
+                      <label for="sell-cond-fair">Задовільний</label>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- type="file": вибір фото з пристрою. accept — показувати лише картинки.-->
+                <div class="form__field">
+                  <label class="form__label" for="sell-photo">Фото обкладинки</label>
+                  <input class="form__control form__control--file" type="file" id="sell-photo" name="photo" accept="image/*">
+                </div> 
+              </fieldset>
+
+              <!-- «Ваші контакти» -->
+              <fieldset class="form__group">
+                <legend class="form__legend">Ваші контакти</legend>
+
+                <div class="form__row">
+                  <div class="form__field">
+                    <label class="form__label" for="sell-name">Ім'я</label>
+                    <input class="form__control" type="text" id="sell-name" name="name"
+                           required minlength="2" maxlength="60" autocomplete="name" placeholder="Наприклад: Анастасія">
+                  </div>
+
+                  <!-- type="tel": на смартфоні відкриває клавіатуру для набору номера.
+                       pattern — регулярний вираз: +380 і 9 цифр.
+                       title — підказка, яку браузер покаже в повідомленні, якщо формат не збігається. -->
+                  <div class="form__field">
+                    <label class="form__label" for="sell-phone">Телефон</label>
+                    <input class="form__control" type="tel" id="sell-phone" name="phone"
+                           required pattern="\+380[0-9]{9}" title="Формат: +380XXXXXXXXX (код +380 і 9 цифр, без пробілів)"
+                           autocomplete="tel" placeholder="+380961234567">
+                  </div>
+                </div>
+
+                <div class="form__row">
+                  <!-- type="email": браузер сам перевіряє наявність @ та крапки в адресі -->
+                  <div class="form__field">
+                    <label class="form__label" for="sell-email">Електронна пошта</label>
+                    <input class="form__control" type="email" id="sell-email" name="email"
+                           required autocomplete="email" placeholder="name@example.com">
+                  </div>
+
+                </div>
+
+                <!-- згода на обробку персональних даних — checkbox із required. -->
+                <div class="form__consent">
+                  <input type="checkbox" id="sell-consent" name="consent" value="yes" required>
+                  <label for="sell-consent">Погоджуюсь на обробку моїх персональних даних. Ми використовуємо їх лише для зв'язку щодо цього оголошення.</label>
+                </div>
+              </fieldset>
+              <div class="form__group form__group--full">
+                <div class="form__field">
+                  <label class="form__label" for="sell-desc">Опис</label>
+                  <textarea class="form__control" id="sell-desc" name="description" rows="3"
+                            minlength="10" maxlength="500" placeholder="Видання, рік, стан сторінок, особливості"></textarea>
+                </div>
+              </div>
+
+              <!-- Кнопка type="submit" відправляє форму -->
+              <button class="btn form__submit" type="submit">Виставити книгу</button>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!--  СЕКЦІЯ «ДОСТАВКА»   -->
+    <section class="delivery" id="delivery">
+      <div class="container">
+
+        <h2 class="title-right">Доставка</h2>
+
+        <div class="table-wrap" role="region" aria-label="Таблиця вартості доставки" tabindex="0">
+          <table class="table">
+
+            <!-- <caption> — підпис таблиці має бути першим елементом усередині <table>.
+                 А показується під таблицею (caption-side: bottom). -->
+
+            <caption>Вартість доставки книг по Україні (орієнтовні тарифи, грн).</caption>
+
+            <!-- <thead> — шапка таблиці. <th scope="col"> — заголовок стовп -->
+            <thead>
+              <tr>
+                <th scope="col">Служба доставки</th>
+                <th scope="col">Термін</th>
+                <th scope="col">Книга до 1 кг</th>
+                <th scope="col">Книга до 5 кг</th>
+                <th scope="col">Накладений платіж</th>
+              </tr>
+            </thead>
+
+            <!-- <tbody> — тіло таблиці. <th scope="row"> — заголовок рядка, решта клітинок — <td> -->
+            <tbody>
+              <tr>
+                <th scope="row">Нова Пошта</th>
+                <td>1–2 дні</td>
+                <td>70 грн</td>
+                <td>95 грн</td>
+                <td>20 грн + 2%</td>
+              </tr>
+              <tr>
+                <th scope="row">Укрпошта</th>
+                <td>3–5 днів</td>
+                <td>45 грн</td>
+                <td>65 грн</td>
+                <td>15 грн + 2%</td>
+              </tr>
+              <tr>
+                <th scope="row">Meest</th>
+                <td>2–3 дні</td>
+                <td>60 грн</td>
+                <td>85 грн</td>
+                <td>25 грн + 2%</td>
+              </tr>
+              <tr>
+                <th scope="row">Кур'єр BookCycle</th>
+                <td>у день замовлення</td>
+                <td>110 грн</td>
+                <td>140 грн</td>
+                <td>безкоштовно</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+
+        <h2 class="title-left">Тарифи</h2>
+        
+        <div class="pricing__list">
+
+          <!-- Тариф 1 -->
+          <article class="plan">
+            <h3 class="plan__title">Старт</h3> 
+            <p class="plan__price"><span class="plan__amount">0 грн</span> / міс</p>
+            <p class="plan__desc">Для тих, хто продає кілька прочитаних книжок.</p> 
+            <ul class="plan__features">
+              <li>До 3 оголошень одночасно</li>
+              <li>Фото книги до 3 шт.</li>
+              <li>Чат із покупцями</li>
+            </ul> 
+            <a class="btn btn--ghost plan__btn" href="#signup">Замовити</a>
+          </article>
+
+          <!-- Тариф 2 plan--featured  рамку, а .plan__badge — мітку зверху -->
+          <article class="plan plan--featured">
+            <span class="plan__badge">Найпопулярніший</span>
+            <h3 class="plan__title">Читач</h3>
+            <p class="plan__price"><span class="plan__amount">99 грн</span> / міс</p>
+            <p class="plan__desc">Для активних продавців і колекціонерів.</p>
+            <ul class="plan__features">
+              <li>До 30 оголошень одночасно</li>
+              <li>Фото книги до 8 шт.</li>
+              <li>Підняття оголошення в топ</li>
+              <li>Знижка 50% на доставку</li>
+            </ul>
+            <a class="btn plan__btn" href="#signup">Замовити</a>
+          </article>
+
+          <!-- Тариф 3 (кнопка вимкнена disabled) -->
+          <article class="plan">
+            <h3 class="plan__title">Книгарня</h3>
+            <p class="plan__price"><span class="plan__amount">299 грн</span> / міс</p>
+            <p class="plan__desc">Для невеликих букіністичних магазинів.</p>
+            <ul class="plan__features">
+              <li>Необмежена кількість оголошень</li>
+              <li>Власна сторінка магазину</li>
+              <li>Статистика переглядів</li>
+              <li>Особистий менеджер</li>
+            </ul>
+            <button class="btn btn--accent plan__btn" type="button" disabled>Незабаром</button>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    </div>
+    <!-- кінець обгортки .deco-zone. -->
+
+    <!-- РЕЄСТРАЦІЯ -->
+    <section class="signup" id="signup">
+      <!-- фонове відео
+           autoplay muted loop playsinline — автозапуск без звуку по колу
+           poster — картинка, поки відео вантажиться
+           aria-hidden="true" — відео лише прикраса-->
+      <video class="bg-video" src="img/video1.mp4" poster="img/videoframe.webp" autoplay muted loop playsinline aria-hidden="true"> 
+      </video>
+
+      <div class="container signup__inner">
+
+        <!-- Рамка з фото -->
+        <div class="frame signup__frame">
+
+          <!-- Біла картка -->
+          <form class="frame__inner signup__form" action="#" method="post">
+            <h2 class="signup__title">Реєстрація</h2>
+            <p class="signup__lead">Заповни форму, щоб створити акаунт</p>
+
+            <!-- Поля форми -->
+            <input class="input" type="text" name="name" placeholder="Ім'я та прізвище" aria-label="Ім'я та прізвище" required>
+            <input class="input" type="email" name="email" placeholder="Електронна пошта" aria-label="Електронна пошта" required>
+            <input class="input" type="password" name="password" placeholder="Пароль" aria-label="Пароль" required>
+
+            <!-- Основна кнопка -->
+            <button class="btn signup__submit" type="submit">Зареєструватись</button>
+
+            <!-- Розділювач «Або» -->
+            <div class="divider">Або</div>
+
+            <!-- Вхід через Google -->
+            <a class="btn btn--white" href="#">
+              <img src="img/gog(1)(1).png" alt="" width="30" height="30" loading="lazy" decoding="async">
+              Увійти через Google
+            </a>
+
+            <!-- Посилання на вхід -->
+            <p class="signup__login">Вже маєш акаунт? <a class="signup__link" href="#">Увійти</a></p>
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ПІДВАЛ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <!-- Колонка 1: логотип і короткий опис -->
+      <div class="footer__brand">
+        <img class="footer__logo" src="img/logo.webp" alt="BookCycle" width="180" height="140" loading="lazy" decoding="async">
+        <p class="footer__about">BookCycle — це екологічна платформа для спільноти книголюбів, де кожна прочитана книга знаходить нового читача.</p>
+      </div>
+
+      <!-- Колонка 2: навігація -->
+      <div class="footer__col">
+        <p class="footer__heading">Навігація</p>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#about">Про нас</a></li>
+          <li><a class="footer__link" href="#how">Як це працює</a></li>
+          <li><a class="footer__link" href="#catalog">Каталог</a></li>
+          <li><a class="footer__link" href="#new">Новинки</a></li>
+          <li><a class="footer__link" href="#top">Вигідна ціна</a></li>
+          <li><a class="footer__link" href="#signup">Увійти</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__right">
+
+        <!-- Контакти -->
+        <div class="footer__col">
+          <p class="footer__heading">Контактні дані</p>
+          <ul class="footer__list">
+            <li class="footer__contact">
+              <img src="img/im1.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+              <a class="footer__link" href="mailto:info@BookCycle.biz">info@BookCycle.biz</a>
+            </li>
+            <li class="footer__contact">
+              <img src="img/kon1.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
+              <a class="footer__link" href="tel:+380969958180">+38 (096) 995-81-20</a>
+            </li>
+          </ul>
+        </div>
+
+        <!--target="_blank" відкриває в новій вкладці, rel="noopener noreferrer" — безпека -->
+        <div class="footer__col2">
+          <p class="footer__heading footer__heading--center">Шукайте нас також</p>
+          <ul class="socials">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="img/ins1.webp" alt="Instagram" width="26" height="26"></a></li>
+            <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer"><img src="img/tel1.webp" alt="Telegram" width="26" height="26"></a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer"><img src="img/tik1.webp" alt="TikTok" width="26" height="26"></a></li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Нижня смуга з копірайтом -->
+    <div class="footer__bar">
+      <p class="footer__copy">Всі права належать "BookCycle" - BookCycle.biz © 2019 - 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
